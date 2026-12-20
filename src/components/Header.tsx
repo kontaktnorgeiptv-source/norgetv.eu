@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Search, User, Menu, X, Tv } from "lucide-react";
 import { useLanguage } from "../LanguageContext";
+import { BRAND_NAME } from "../siteConfig";
 import LanguageSwitcher from "./LanguageSwitcher";
 import AuthModal from "./AuthModal";
 
