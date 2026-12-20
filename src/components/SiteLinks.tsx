@@ -15,6 +15,7 @@ import { LangCode } from "../i18n";
 
 const HEADINGS: Record<string, { pages: string; network: string; resources: string }> = {
   sv: { pages: "Populära sidor", network: "Vårt IPTV-nätverk", resources: "Användbara resurser" },
+  no: { pages: "Populære sider", network: "Vårt IPTV-nettverk", resources: "Nyttige ressurser" },
   nl: { pages: "Populaire pagina's", network: "Ons IPTV-netwerk", resources: "Handige bronnen" },
   en: { pages: "Popular pages", network: "Our IPTV network", resources: "Useful resources" },
   de: { pages: "Beliebte Seiten", network: "Unser IPTV-Netzwerk", resources: "Nützliche Links" },

@@ -52,6 +52,13 @@ const heroSlides: Record<string, Slide[]> = {
     { tag: "NIEUW BIJ NORGE TV", title: "Thunderbolts*.", titleAccent: "Nu streamen.", desc: "Pure Marvel-actie — exclusief inbegrepen in je NORGE TV abonnement.", bg: SLIDE_BG[3] },
     { tag: "BLOCKBUSTER 2025", title: "Mission: Impossible.", titleAccent: "The Final Reckoning.", desc: "Tom Cruise keert terug — de ultieme actie-ervaring in Ultra HD.", bg: SLIDE_BG[4] },
   ],
+  no: [
+    { tag: "PREMIUM IPTV-LEVERANDØR", title: "IPTV i Norge, enkelt.", titleAccent: "Ett premium-abonnement.", desc: "NORGE TV — kjøp norsk IPTV med over 69 000 livekanaler og 220 000+ filmer og serier i opptil 8K, umiddelbart på alle enheter.", bg: SLIDE_BG[0] },
+    { tag: "LIVE SPORT", title: "Eliteserien, Champions League,", titleAccent: "F1 og mer.", desc: "Alle de store ligaene og begivenhetene live i Ultra HD — uten geoblokkering.", bg: SLIDE_BG[1] },
+    { tag: "FILM & SERIER", title: "Blockbustere & originaler.", titleAccent: "8K-kvalitet.", desc: "Netflix, Disney+, HBO, Viaplay, C More — alt samlet i ett abonnement.", bg: SLIDE_BG[2] },
+    { tag: "NYTT HOS NORGE TV", title: "Thunderbolts*.", titleAccent: "Se nå.", desc: "Ren Marvel-action — inkludert eksklusivt i ditt NORGE TV-abonnement.", bg: SLIDE_BG[3] },
+    { tag: "BLOCKBUSTER 2025", title: "Mission: Impossible.", titleAccent: "The Final Reckoning.", desc: "Tom Cruise er tilbake — den ultimate actionopplevelsen i Ultra HD.", bg: SLIDE_BG[4] },
+  ],
 };
 
 const heroCategories: Record<string, string[]> = {
@@ -59,6 +66,7 @@ const heroCategories: Record<string, string[]> = {
   de: ["Aktuelles", "TV", "NORGE TV+", "Sport", "Musik", "Kids", "Angebote", "Streaming"],
   en: ["News", "TV", "NORGE TV+", "Sports", "Music", "Kids", "Deals", "Streaming"],
   nl: ["Nieuws", "TV", "NORGE TV+", "Sport", "Muziek", "Kids", "Aanbiedingen", "Streaming"],
+  no: ["Nyheter", "TV", "NORGE TV+", "Sport", "Musikk", "Barn", "Tilbud", "Strømming"],
 };
 
 const heroCta: Record<string, string> = {
@@ -66,6 +74,7 @@ const heroCta: Record<string, string> = {
   de: "Mehr erfahren",
   en: "Learn more",
   nl: "Meer informatie",
+  no: "Les mer",
 };
 
 const CATEGORY_ICONS = [Newspaper, Tv, MonitorPlay, Globe, Music, SmilePlus, ShoppingBag, Play];

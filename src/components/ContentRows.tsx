@@ -107,6 +107,27 @@ const contentTexts: Record<string, ContentRowText> = {
       streaming: "STREAMINGTJÄNSTER",
     },
   },
+  no: {
+    freeLabel: "GRATIS & UTEN INNLOGGING:",
+    getIt: "SKAFF DEG",
+    seriesHighlights: "SERIEHØYDEPUNKTER",
+    euFilms: "NORSKE OG EUROPEISKE FILMER OG SERIER",
+    promoLabels: {
+      moviesIncl: "FILM & SERIER INKLUDERT:",
+      highlightsIncl: "HØYDEPUNKTER INKLUDERT:",
+      concertsIncl: "KONSERTER INKLUDERT:",
+      channelsIncl: "OVER 160 KANALER INKLUDERT:",
+      integrated: "HELT INTEGRERT:",
+    },
+    promoTitles: {
+      subscribe: "BESTILL NORGE TV",
+      iptvPlus: "NORGE TV+",
+      sport: "NORGE TV SPORT",
+      music: "NORGE TV MUSIKK",
+      freeTV: "SE PÅ GRATIS-TV",
+      streaming: "STRØMMETJENESTER",
+    },
+  },
   de: {
     freeLabel: "KOSTENLOS & OHNE LOGIN:",
     getIt: "HOL DIR",

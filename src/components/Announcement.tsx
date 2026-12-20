@@ -9,6 +9,7 @@ const announcementTexts: Record<string, { joinNow: string; badge: string; title1
   de: { joinNow: "Jetzt beitreten", badge: "FIFA WM 2026", title1: "Erlebe die", titleAccent: "FIFA WM", title2: "Live.", subtitle1: "In ganz Europa mit uns —", subtitleAccent: "sei dabei!", cta: "Paket wählen", imgAlt: "FIFA Weltmeisterschaft 2026" },
   en: { joinNow: "Join Now", badge: "FIFA World Cup 2026", title1: "Watch the", titleAccent: "FIFA World Cup", title2: "Live.", subtitle1: "All across Europe with us —", subtitleAccent: "be there!", cta: "Choose a plan", imgAlt: "FIFA World Cup 2026" },
   nl: { joinNow: "Nu deelnemen", badge: "FIFA WK 2026", title1: "Bekijk de", titleAccent: "FIFA WK", title2: "Live.", subtitle1: "Overal in Europa met ons —", subtitleAccent: "wees erbij!", cta: "Kies een pakket", imgAlt: "FIFA Wereldkampioenschap 2026" },
+  no: { joinNow: "Bli med nå", badge: "FIFA VM 2026", title1: "Se", titleAccent: "FIFA VM", title2: "Live.", subtitle1: "Over hele Europa med oss —", subtitleAccent: "vær med!", cta: "Velg et abonnement", imgAlt: "FIFA Verdensmesterskap 2026" },
 };
 
 export default function Announcement({ onPricingClick }: AnnouncementProps) {
