@@ -1,3 +1,4 @@
+import { KEEP_KW_SLUGS } from "./keepList";
 import { KW_PILLARS } from "./kwPillars";
 import { KW_2027_PAGES } from "./kw2027Pages";
 import { SITE_URL as SITE, BRAND_NAME, WA_NUMBER } from "../siteConfig";
@@ -573,7 +574,7 @@ const RAW_KEYWORD_PAGES: KeywordPage[] = [...KW_2027_PAGES, ...KW_PILLARS,
 // or lists the same <loc> in the sitemap twice.
 export const KEYWORD_PAGES: KeywordPage[] = RAW_KEYWORD_PAGES
   .map((p) => ({ ...p, lang: p.lang ?? ("sv" as LangCode) }))
-  .filter((p, i, a) => a.findIndex((x) => x.slug === p.slug) === i);
+  .filter((p, i, a) => a.findIndex((x) => x.slug === p.slug) === i).filter((p) => KEEP_KW_SLUGS.has(p.slug));
 
 export function getKeywordPage(slug: string): KeywordPage | undefined {
   return KEYWORD_PAGES.find((p) => p.slug === slug);
